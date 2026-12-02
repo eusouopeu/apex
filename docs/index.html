@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apps e Extensões</title>
+<meta name="description" content="Versões mais recentes dos apps Android e das extensões de navegador do Pedro, com links fixos de download.">
+<meta name="theme-color" content="#f5f5f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181c" media="(prefers-color-scheme: dark)">
+<script>try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch{}</script>
+<style>
+@font-face{font-family:"Lato";font-weight:700;font-display:swap;src:url("fonts/Lato-700.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-weight:900;font-display:swap;src:url("fonts/Lato-900.woff2") format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:400 800;font-display:swap;src:url("fonts/Montserrat-Variable.woff2") format("woff2")}
+:root,:root[data-tema="claro"]{--paper:#f5f5f8;--paper-2:#ecebf2;--card:#fff;--ink:#1e1b26;--ink-2:#2d2938;--ink-3:#423e50;--sub:#5b6472;--line:#e3e2e8;--line-strong:#cfcdd8;--caneta:#6d28d9;--caneta-forte:#5b21b6;--caneta-soft:#f0e9fc;--on-ink:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-tema="claro"]){--paper:#14181c;--paper-2:#1a1f24;--card:#1d2226;--ink:#e9eae5;--ink-2:#d3d5d0;--ink-3:#b6b9b4;--sub:#98a0a6;--line:#33383d;--line-strong:#454b52;--caneta:#a78bfa;--caneta-forte:#c4b5fd;--caneta-soft:#2a2145;--on-ink:#14181c;color-scheme:dark}}
+:root[data-tema="escuro"]{--paper:#14181c;--paper-2:#1a1f24;--card:#1d2226;--ink:#e9eae5;--ink-2:#d3d5d0;--ink-3:#b6b9b4;--sub:#98a0a6;--line:#33383d;--line-strong:#454b52;--caneta:#a78bfa;--caneta-forte:#c4b5fd;--caneta-soft:#2a2145;--on-ink:#14181c;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Montserrat",system-ui,-apple-system,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Lato",system-ui,sans-serif;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit}
+::selection{background:var(--caneta-soft)}
+:focus-visible{outline:2px solid var(--caneta);outline-offset:2px}
+.topo{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;padding:12px 16px;background:color-mix(in srgb,var(--paper) 95%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topo .num{color:var(--caneta);font-weight:700;font-size:11px}
+.topo .tit{font-weight:600;font-size:14px}
+.topo button{margin-left:auto;width:32px;height:32px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--sub);cursor:pointer}
+.barra{height:3px;background:var(--line)}.barra i{display:block;height:100%;width:100%;background:var(--caneta)}
+main{max-width:960px;margin:0 auto;padding:28px 20px 64px}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--sub)}
+.meta b{color:var(--caneta)}
+.meta .rot{text-transform:uppercase;letter-spacing:.16em;font-weight:600;font-size:10px}
+.meta .pill{margin-left:6px;padding:2px 8px;border-radius:99px;background:var(--caneta-soft);color:var(--caneta);font-weight:700}
+h1{font-weight:900;font-size:clamp(32px,6vw,44px);margin:18px 0 8px}
+.sub{color:var(--ink-3);font-size:15px;max-width:60ch}
+.miudo{color:var(--sub);font-size:12px;margin-top:6px}
+.secoes{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 8px}
+.secoes .rot{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sub);margin-right:4px}
+.chip{font:600 12px "Montserrat",sans-serif;padding:4px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink-3);text-decoration:none}
+.chip:hover{border-color:var(--caneta);color:var(--caneta)}
+.chip.ativo{background:var(--caneta);border-color:var(--caneta);color:var(--on-ink)}
+section{margin-top:36px;scroll-margin-top:70px}
+h2{font-weight:700;font-size:27px;margin-bottom:16px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:10px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.card h3{font-weight:700;font-size:18px}
+.card p{color:var(--sub);font-size:13px;flex:1}
+.card .rodape{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.versao{font-size:11px;color:var(--sub)}.versao b{color:var(--ink-3);font-weight:600}
+.baixar{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:99px;background:var(--caneta);color:var(--on-ink);font-weight:600;font-size:13px;text-decoration:none}
+.baixar:hover{background:var(--caneta-forte)}
+.baixar.off{background:var(--paper-2);color:var(--sub);pointer-events:none}
+.nota{margin-top:14px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2);font-size:13px;color:var(--ink-3)}
+.nota b{color:var(--ink)}
+code{font-size:12px;padding:1px 5px;border-radius:5px;background:var(--card);border:1px solid var(--line)}
+footer{margin-top:48px;font-size:12px;color:var(--sub);border-top:1px solid var(--line);padding-top:16px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <span class="num">01</span><span class="tit">Apps e Extensões</span>
+  <button id="tema" aria-label="Alternar tema claro e escuro" title="Alternar tema">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+</header>
+<div class="barra"><i></i></div>
+<main>
+  <div class="meta"><span><b>01</b> / 01</span><span class="rot">Atualizado<span class="pill">02/12/2026</span></span></div>
+  <h1>Apps e Extensões</h1>
+  <p class="sub">Versões mais recentes dos meus apps Android e das minhas extensões de navegador. Os botões apontam sempre para a última versão publicada.</p>
+  <p class="miudo">Sincronizado automaticamente a partir dos projetos</p>
+  <nav class="secoes" aria-label="Seções">
+    <span class="rot">Seções</span>
+    <a class="chip ativo" href="#apps">Apps Android</a>
+    <a class="chip" href="#extensoes">Extensões</a>
+    <a class="chip" href="#instalar">Como instalar</a>
+  </nav>
+
+  <section id="apps">
+    <h2>Apps Android</h2>
+    <div class="grade">
+      <article class="card"><h3>e-ditado</h3><p>Converte PDF em texto legível e editável no celular</p><div class="rodape"><span class="versao">Versão <b>2026.11.29-2</b> · 29/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/e-ditado/e-ditado.apk" download>Baixar APK</a></div></article>
+      <article class="card"><h3>Pombo</h3><p>Mensageiro pessoal entre celular e Mac</p><div class="rodape"><span class="versao">Versão <b>2026.12.02-2</b> · 02/12/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/pombo/Pombo.apk" download>Baixar APK</a></div></article>
+      <article class="card"><h3>Todavia</h3><p>Radar de notícias de jornais brasileiros</p><div class="rodape"><span class="versao">Versão <b>2026.11.21-1</b> · 22/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/todavia/Todavia.apk" download>Baixar APK</a></div></article>
+    </div>
+  </section>
+
+  <section id="extensoes">
+    <h2>Extensões de navegador</h2>
+    <div class="grade">
+      <article class="card"><h3>Zimu</h3><p>Legendas da Netflix, YouTube e Prime Video como estudo de mandarim</p><div class="rodape"><span class="versao">Versão <b>2026.11.15-1</b> · 16/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/zimu/Zimu.zip" download>Baixar ZIP</a></div></article>
+      <article class="card"><h3>Leitor de Mandarim</h3><p>Consulta de mandarim em páginas (aposentada, substituída pelo Zimu)</p><div class="rodape"><span class="versao">Versão <b>1.1.0 (3937cd1)</b> · 16/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/leitor-mandarim/Leitor-de-Mandarim.zip" download>Baixar ZIP</a></div></article>
+      <article class="card"><h3>Sessões de abas</h3><p>Salva e restaura sessões de abas</p><div class="rodape"><span class="versao">Versão <b>2026.12.2.1 (653ea65)</b> · 02/12/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/sessoes-de-abas/Sessoes-de-abas.zip" download>Baixar ZIP</a></div></article>
+    </div>
+  </section>
+
+  <section id="instalar">
+    <h2>Como instalar</h2>
+    <div class="nota"><b>Apps:</b> baixe o APK no celular e, quando o Android pedir, permita a instalação de fontes desconhecidas. São builds de debug, assinadas sempre com a mesma chave, então uma versão nova instala por cima da antiga.</div>
+    <div class="nota"><b>Extensões:</b> descompacte o ZIP, abra <code>chrome://extensions</code> (ou <code>vivaldi://extensions</code>), ative o modo de desenvolvedor e use “Carregar sem compactação” apontando para a pasta descompactada.</div>
+  </section>
+
+  <footer>Código desta página e da sincronização: <a href="https://github.com/eusouopeu/apps-e-extensoes">github.com/eusouopeu/apps-e-extensoes</a></footer>
+</main>
+<script>
+document.getElementById('tema').addEventListener('click',()=>{const r=document.documentElement;const escuro=r.dataset.tema?r.dataset.tema==='escuro':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.tema=escuro?'claro':'escuro';try{localStorage.setItem('tema',r.dataset.tema)}catch{}});
+const chips=[...document.querySelectorAll('.chip')];const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)chips.forEach(c=>c.classList.toggle('ativo',c.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});document.querySelectorAll('section').forEach(s=>obs.observe(s));
+</script>
+</body>
+</html>

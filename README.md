@@ -28,4 +28,6 @@ compactação" apontando para a pasta descompactada.
 
 ---
 
+Página: https://eusouopeu.github.io/apps-e-extensoes/
+
 Atualizado automaticamente por `sincronizar.mjs`.
