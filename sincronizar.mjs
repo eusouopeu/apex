@@ -54,6 +54,18 @@ function localizar(item) {
     const data = sh('git', ['-C', dir, 'log', '-1', '--format=%ct']);
     return { arquivo, versao: `${manifesto.version} (${commit})`, mtime: 0, chave: commit, data: Number(data) * 1000 };
   }
+  if (item.gitArquivo) {
+    // Userscript: publica o arquivo como está no último commit.
+    const commit = sh('git', ['-C', dir, 'log', '-1', '--format=%h', '--', item.gitArquivo]);
+    const conteudo = sh('git', ['-C', dir, 'show', `HEAD:${item.gitArquivo}`]) + '\n';
+    const tmp = join(tmpdir(), 'apex');
+    mkdirSync(tmp, { recursive: true });
+    const arquivo = join(tmp, item.asset);
+    writeFileSync(arquivo, conteudo);
+    const versao = conteudo.match(/@version\s+(\S+)/)?.[1] ?? commit;
+    const data = sh('git', ['-C', dir, 'log', '-1', '--format=%ct', '--', item.gitArquivo]);
+    return { arquivo, versao, mtime: 0, chave: sha256(arquivo), data: Number(data) * 1000 };
+  }
   return null;
 }
 
@@ -66,6 +78,7 @@ function garantirRelease(item) {
 }
 
 function urlDownload(item) {
+  if (item.tipo === 'script') return `https://eusouopeu.github.io/apex/scripts/${item.asset}`;
   return `https://github.com/${REPO}/releases/download/${item.slug}/${item.asset}`;
 }
 
@@ -76,7 +89,9 @@ function gerarPagina(estado) {
   const card = (item) => {
     const e = estado[item.slug];
     const botao = e
-      ? `<a class="baixar" href="${urlDownload(item)}" download>Baixar ${item.tipo === 'apk' ? 'APK' : 'ZIP'}</a>`
+      ? item.tipo === 'script'
+        ? `<a class="baixar" href="${urlDownload(item)}">Instalar script</a>`
+        : `<a class="baixar" href="${urlDownload(item)}" download>Baixar ${item.tipo === 'apk' ? 'APK' : 'ZIP'}</a>`
       : '<span class="baixar off">Em breve</span>';
     const versao = e ? `<span class="versao">Versão <b>${esc(e.versao)}</b> · ${dataBr(e.data)}</span>` : '<span class="versao">Ainda não publicado</span>';
     return `      <article class="card"><h3>${esc(item.nome)}</h3><p>${esc(item.descricao)}</p><div class="rodape">${versao}${botao}</div></article>`;
@@ -86,6 +101,7 @@ function gerarPagina(estado) {
   return readFileSync(join(AQUI, 'pagina.html'), 'utf8')
     .replace('{{APPS}}', lista('apk'))
     .replace('{{EXTENSOES}}', lista('zip'))
+    .replace('{{SCRIPTS}}', lista('script'))
     .replace('{{ATUALIZADO}}', dataBr(datas.at(-1)));
 }
 
@@ -98,7 +114,7 @@ function gerarReadme(estado) {
   const tabela = (tipo) => ITENS.filter((i) => i.tipo === tipo && !i.pausado).map(linha).join('\n');
   return `# ApEx · Apps e Extensões
 
-Versões mais recentes dos meus apps Android e extensões de navegador. Os links
+Versões mais recentes dos meus apps Android, extensões de navegador e scripts. Os links
 abaixo são fixos: apontam sempre para a última versão publicada.
 
 ## Apps Android
@@ -119,6 +135,16 @@ ${tabela('zip')}
 Para instalar no Chrome, Vivaldi ou Edge: descompacte o ZIP, abra
 \`chrome://extensions\`, ative o modo de desenvolvedor e use "Carregar sem
 compactação" apontando para a pasta descompactada.
+
+## Scripts
+
+| Script | Descrição | Versão | Instalar |
+|---|---|---|---|
+${tabela('script')}
+
+Para instalar, tenha o Tampermonkey (ou Violentmonkey) no navegador e abra o
+link: o gerenciador mostra a tela de instalação. As atualizações seguem
+automáticas pelo próprio gerenciador.
 
 ---
 
@@ -144,6 +170,15 @@ for (const item of ITENS) {
   if (!forcar && estado[item.slug]?.hash === hash) { console.log(`${item.slug}: sem mudança (${atual.versao})`); continue; }
 
   if (simular) { console.log(`${item.slug}: publicaria ${atual.versao} de ${atual.arquivo}`); continue; }
+  const data = new Date(atual.data ?? atual.mtime).toISOString().slice(0, 10);
+  if (item.tipo === 'script') {
+    mkdirSync(join(AQUI, 'docs', 'scripts'), { recursive: true });
+    writeFileSync(join(AQUI, 'docs', 'scripts', item.asset), readFileSync(atual.arquivo));
+    estado[item.slug] = { versao: atual.versao, hash, data };
+    mudou = true;
+    console.log(`${item.slug}: publicado ${atual.versao}`);
+    continue;
+  }
   garantirRelease(item);
   const tmp = join(tmpdir(), 'apex', 'envio');
   rmSync(tmp, { recursive: true, force: true });
@@ -151,7 +186,6 @@ for (const item of ITENS) {
   const envio = join(tmp, item.asset);
   writeFileSync(envio, readFileSync(atual.arquivo));
   sh('gh', ['release', 'upload', item.slug, envio, '-R', REPO, '--clobber']);
-  const data = new Date(atual.data ?? atual.mtime).toISOString().slice(0, 10);
   sh('gh', ['release', 'edit', item.slug, '-R', REPO, '--title', `${item.nome} ${atual.versao}`,
     '--notes', `Versão ${atual.versao}, gerada em ${data}.\n\nArquivo de origem: \`${basename(atual.arquivo)}\`.`]);
   estado[item.slug] = { versao: atual.versao, hash, data };

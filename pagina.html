@@ -72,12 +72,13 @@ footer{margin-top:48px;font-size:12px;color:var(--sub);border-top:1px solid var(
 <main>
   <div class="meta"><span><b>01</b> / 01</span><span class="rot">Atualizado<span class="pill">{{ATUALIZADO}}</span></span></div>
   <h1 class="apex" aria-label="ApEx, Apps e Extensões"><span class="ap">Ap</span><span class="ex">Ex</span></h1>
-  <p class="sub apex"><b class="ap">Ap</b>ps e <b class="ex">Ex</b>tensões: versões mais recentes dos meus apps Android e das minhas extensões de navegador. Os botões apontam sempre para a última versão publicada.</p>
+  <p class="sub apex"><b class="ap">Ap</b>ps e <b class="ex">Ex</b>tensões: versões mais recentes dos meus apps Android e das minhas extensões de navegador, além de scripts para o navegador. Os botões apontam sempre para a última versão publicada.</p>
   <p class="miudo">Sincronizado automaticamente a partir dos projetos</p>
   <nav class="secoes" aria-label="Seções">
     <span class="rot">Seções</span>
     <a class="chip ativo" href="#apps">Apps Android</a>
     <a class="chip" href="#extensoes">Extensões</a>
+    <a class="chip" href="#scripts">Scripts</a>
     <a class="chip" href="#instalar">Como instalar</a>
   </nav>
 
@@ -95,10 +96,18 @@ footer{margin-top:48px;font-size:12px;color:var(--sub);border-top:1px solid var(
     </div>
   </section>
 
+  <section id="scripts">
+    <h2>Scripts</h2>
+    <div class="grade">
+{{SCRIPTS}}
+    </div>
+  </section>
+
   <section id="instalar">
     <h2>Como instalar</h2>
     <div class="nota"><b>Apps:</b> baixe o APK no celular e, quando o Android pedir, permita a instalação de fontes desconhecidas. São builds de debug, assinadas sempre com a mesma chave, então uma versão nova instala por cima da antiga.</div>
     <div class="nota"><b>Extensões:</b> descompacte o ZIP, abra <code>chrome://extensions</code> (ou <code>vivaldi://extensions</code>), ative o modo de desenvolvedor e use “Carregar sem compactação” apontando para a pasta descompactada.</div>
+    <div class="nota"><b>Scripts:</b> instale o Tampermonkey (ou Violentmonkey) no navegador e clique em “Instalar script”; o gerenciador abre a tela de instalação e cuida das atualizações.</div>
   </section>
 
   <footer>Código desta página e da sincronização: <a href="https://github.com/eusouopeu/apex">github.com/eusouopeu/apex</a></footer>
