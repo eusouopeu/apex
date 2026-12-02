@@ -5,5 +5,5 @@
   {"slug": "todavia", "nome": "Todavia", "tipo": "apk", "descricao": "Radar de notícias de jornais brasileiros", "pasta": "apps/todavia", "arquivo": "apk/radar-noticias.apk", "asset": "Todavia.apk"},
   {"slug": "zimu", "nome": "Zimu", "tipo": "zip", "descricao": "Legendas da Netflix, YouTube e Prime Video como estudo de mandarim", "pasta": "extensoes/navegador/zimu", "padrao": "^Zimu-(.+)\\.zip$", "asset": "Zimu.zip"},
   {"slug": "leitor-mandarim", "nome": "Leitor de Mandarim", "tipo": "zip", "descricao": "Consulta de mandarim em páginas (aposentada, substituída pelo Zimu)", "pasta": "extensoes/navegador/leitor-mandarim", "gitZip": true, "excluir": [".gitignore", "*.md"], "asset": "Leitor-de-Mandarim.zip"},
-  {"slug": "sessoes-de-abas", "nome": "Sessões de abas", "tipo": "zip", "descricao": "Salva e restaura sessões de abas", "pasta": "extensoes/navegador/sessoes-de-abas", "gitZip": true, "excluir": [".gitignore", "*.md", "test", "package.json", "pnpm-lock.yaml", "jsconfig.json"], "asset": "Sessoes-de-abas.zip"}
+  {"slug": "sessoes-de-abas", "nome": "Abadá", "tipo": "zip", "descricao": "Salva e restaura sessões de abas", "pasta": "extensoes/navegador/sessoes-de-abas", "gitZip": true, "excluir": [".gitignore", "*.md", "test", "package.json", "pnpm-lock.yaml", "jsconfig.json"], "asset": "Sessoes-de-abas.zip"}
 ]

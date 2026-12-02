@@ -20,7 +20,7 @@ desconhecidas quando o Android pedir. São builds de debug.
 |---|---|---|---|
 | Zimu | Legendas da Netflix, YouTube e Prime Video como estudo de mandarim | 2026.11.15-1 | [Zimu.zip](https://github.com/eusouopeu/apps-e-extensoes/releases/download/zimu/Zimu.zip) |
 | Leitor de Mandarim | Consulta de mandarim em páginas (aposentada, substituída pelo Zimu) | 1.1.0 (3937cd1) | [Leitor-de-Mandarim.zip](https://github.com/eusouopeu/apps-e-extensoes/releases/download/leitor-mandarim/Leitor-de-Mandarim.zip) |
-| Sessões de abas | Salva e restaura sessões de abas | 2026.12.2.1 (653ea65) | [Sessoes-de-abas.zip](https://github.com/eusouopeu/apps-e-extensoes/releases/download/sessoes-de-abas/Sessoes-de-abas.zip) |
+| Abadá | Salva e restaura sessões de abas | 2026.12.2.2 (a604bbf) | [Sessoes-de-abas.zip](https://github.com/eusouopeu/apps-e-extensoes/releases/download/sessoes-de-abas/Sessoes-de-abas.zip) |
 
 Para instalar no Chrome, Vivaldi ou Edge: descompacte o ZIP, abra
 `chrome://extensions`, ative o modo de desenvolvedor e use "Carregar sem
