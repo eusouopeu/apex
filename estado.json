@@ -1,0 +1,32 @@
+{
+  "e-ditado": {
+    "versao": "2026.11.29-2",
+    "hash": "544839ed8d7c27e3c98b47834ad029b4ab9165d7219beb7d68ebfa52a8f77975",
+    "data": "2026-11-29"
+  },
+  "pombo": {
+    "versao": "2026.12.02-2",
+    "hash": "35dd8fa3f4cda8eb8a5eb3b5fb7090113af62d7517a24906b30d52843d466a02",
+    "data": "2026-12-02"
+  },
+  "todavia": {
+    "versao": "2026.11.21-1",
+    "hash": "6b64045dc5f7c30274c0aa196985d5386eb3819fb5e5f90abb4e0df37bc60b45",
+    "data": "2026-11-22"
+  },
+  "zimu": {
+    "versao": "2026.11.15-1",
+    "hash": "e4a83b9d17d104a843ae27735deeb112c1af6f3af7d709116860dc803f46970e",
+    "data": "2026-11-16"
+  },
+  "leitor-mandarim": {
+    "versao": "1.1.0 (3937cd1)",
+    "hash": "3937cd1",
+    "data": "2026-11-16"
+  },
+  "sessoes-de-abas": {
+    "versao": "2026.12.2.1 (653ea65)",
+    "hash": "653ea65",
+    "data": "2026-12-02"
+  }
+}
