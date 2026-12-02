@@ -18,7 +18,7 @@ desconhecidas quando o Android pedir. São builds de debug.
 
 | Extensão | Descrição | Versão | Download |
 |---|---|---|---|
-| Gogó | Legendas da Netflix, YouTube e Prime Video como estudo de mandarim | 2026.11.15-1 | [Zimu.zip](https://github.com/eusouopeu/apex/releases/download/zimu/Zimu.zip) |
+| Gogó | Legendas da Netflix, YouTube e Prime Video como estudo de mandarim | 2026.12.2-1 | [Zimu.zip](https://github.com/eusouopeu/apex/releases/download/zimu/Zimu.zip) |
 | Leitor de Mandarim | Consulta de mandarim em páginas (aposentada, substituída pelo Gogó) | 1.1.0 (3937cd1) | [Leitor-de-Mandarim.zip](https://github.com/eusouopeu/apex/releases/download/leitor-mandarim/Leitor-de-Mandarim.zip) |
 | Abadá | Salva e restaura sessões de abas | 2026.12.2.2 (a604bbf) | [Sessoes-de-abas.zip](https://github.com/eusouopeu/apex/releases/download/sessoes-de-abas/Sessoes-de-abas.zip) |
 
