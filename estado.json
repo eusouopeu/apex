@@ -20,8 +20,28 @@
     "data": "2026-12-02"
   },
   "sessoes-de-abas": {
-    "versao": "2026.12.2.2 (a604bbf)",
-    "hash": "a604bbf",
+    "versao": "2026.12.2.2 (f35d32f)",
+    "hash": "f35d32f",
+    "data": "2026-12-02"
+  },
+  "cadaqual": {
+    "versao": "2026.12.2.5 (ccb3282)",
+    "hash": "ccb3282",
+    "data": "2026-12-02"
+  },
+  "ditocujo": {
+    "versao": "2026.11.12.1",
+    "hash": "0e49e7b7264f9d83e6aa01cc3cd040e53d891497c02e21dbfa239b6acba4e176",
+    "data": "2026-11-13"
+  },
+  "crivo": {
+    "versao": "2026.12.2.1",
+    "hash": "3affb375b56f811cd1e719965e2fa0e74048a8e1718a067f1138bbfe75c29ff8",
+    "data": "2026-12-02"
+  },
+  "crivotube": {
+    "versao": "2026.12.2.2",
+    "hash": "d28e0ee7b7b1f1487c427710b78f7b039a5781d64f5e5edc68416649bab86e38",
     "data": "2026-12-02"
   }
 }

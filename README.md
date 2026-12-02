@@ -1,6 +1,6 @@
 # ApEx · Apps e Extensões
 
-Versões mais recentes dos meus apps Android e extensões de navegador. Os links
+Versões mais recentes dos meus apps Android, extensões de navegador e scripts. Os links
 abaixo são fixos: apontam sempre para a última versão publicada.
 
 ## Apps Android
@@ -19,12 +19,24 @@ desconhecidas quando o Android pedir. São builds de debug.
 | Extensão | Descrição | Versão | Download |
 |---|---|---|---|
 | Gogó | Legendas da Netflix, YouTube e Prime Video como estudo de mandarim | 2026.12.2-1 | [Zimu.zip](https://github.com/eusouopeu/apex/releases/download/zimu/Zimu.zip) |
-| Leitor de Mandarim | Consulta de mandarim em páginas (aposentada, substituída pelo Gogó) | 1.1.0 (3937cd1) | [Leitor-de-Mandarim.zip](https://github.com/eusouopeu/apex/releases/download/leitor-mandarim/Leitor-de-Mandarim.zip) |
-| Abadá | Salva e restaura sessões de abas | 2026.12.2.2 (a604bbf) | [Sessoes-de-abas.zip](https://github.com/eusouopeu/apex/releases/download/sessoes-de-abas/Sessoes-de-abas.zip) |
+| Abadá | Salva e restaura sessões de abas | 2026.12.2.2 (f35d32f) | [Sessoes-de-abas.zip](https://github.com/eusouopeu/apex/releases/download/sessoes-de-abas/Sessoes-de-abas.zip) |
+| CadaQual | Empilha as abas sozinho conforme termos no título (pilhas no Vivaldi, grupos no Chrome) | 2026.12.2.5 (ccb3282) | [CadaQual.zip](https://github.com/eusouopeu/apex/releases/download/cadaqual/CadaQual.zip) |
 
 Para instalar no Chrome, Vivaldi ou Edge: descompacte o ZIP, abra
 `chrome://extensions`, ative o modo de desenvolvedor e use "Carregar sem
 compactação" apontando para a pasta descompactada.
+
+## Scripts
+
+| Script | Descrição | Versão | Instalar |
+|---|---|---|---|
+| DitoCujo | Gera a referência ABNT e a citação da página aberta, completando pelo DOI | 2026.11.12.1 | [ditocujo.user.js](https://eusouopeu.github.io/apex/scripts/ditocujo.user.js) |
+| Crivo | Filtros, bloqueio de domínios, ordenação e agrupamento nos resultados do Ecosia e do Startpage | 2026.12.2.1 | [crivo.user.js](https://eusouopeu.github.io/apex/scripts/crivo.user.js) |
+| CrivoTube | Filtros, ordenação e agrupamento nas listagens do YouTube, mais controles extras no player | 2026.12.2.2 | [crivotube.user.js](https://eusouopeu.github.io/apex/scripts/crivotube.user.js) |
+
+Para instalar, tenha o Tampermonkey (ou Violentmonkey) no navegador e abra o
+link: o gerenciador mostra a tela de instalação. As atualizações seguem
+automáticas pelo próprio gerenciador.
 
 ---
 

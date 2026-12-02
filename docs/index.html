@@ -72,12 +72,13 @@ footer{margin-top:48px;font-size:12px;color:var(--sub);border-top:1px solid var(
 <main>
   <div class="meta"><span><b>01</b> / 01</span><span class="rot">Atualizado<span class="pill">02/12/2026</span></span></div>
   <h1 class="apex" aria-label="ApEx, Apps e Extensões"><span class="ap">Ap</span><span class="ex">Ex</span></h1>
-  <p class="sub apex"><b class="ap">Ap</b>ps e <b class="ex">Ex</b>tensões: versões mais recentes dos meus apps Android e das minhas extensões de navegador. Os botões apontam sempre para a última versão publicada.</p>
+  <p class="sub apex"><b class="ap">Ap</b>ps e <b class="ex">Ex</b>tensões: versões mais recentes dos meus apps Android e das minhas extensões de navegador, além de scripts para o navegador. Os botões apontam sempre para a última versão publicada.</p>
   <p class="miudo">Sincronizado automaticamente a partir dos projetos</p>
   <nav class="secoes" aria-label="Seções">
     <span class="rot">Seções</span>
     <a class="chip ativo" href="#apps">Apps Android</a>
     <a class="chip" href="#extensoes">Extensões</a>
+    <a class="chip" href="#scripts">Scripts</a>
     <a class="chip" href="#instalar">Como instalar</a>
   </nav>
 
@@ -94,8 +95,17 @@ footer{margin-top:48px;font-size:12px;color:var(--sub);border-top:1px solid var(
     <h2>Extensões de navegador</h2>
     <div class="grade">
       <article class="card"><h3>Gogó</h3><p>Legendas da Netflix, YouTube e Prime Video como estudo de mandarim</p><div class="rodape"><span class="versao">Versão <b>2026.12.2-1</b> · 02/12/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/zimu/Zimu.zip" download>Baixar ZIP</a></div></article>
-      <article class="card"><h3>Leitor de Mandarim</h3><p>Consulta de mandarim em páginas (aposentada, substituída pelo Gogó)</p><div class="rodape"><span class="versao">Versão <b>1.1.0 (3937cd1)</b> · 16/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/leitor-mandarim/Leitor-de-Mandarim.zip" download>Baixar ZIP</a></div></article>
-      <article class="card"><h3>Abadá</h3><p>Salva e restaura sessões de abas</p><div class="rodape"><span class="versao">Versão <b>2026.12.2.2 (a604bbf)</b> · 02/12/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/sessoes-de-abas/Sessoes-de-abas.zip" download>Baixar ZIP</a></div></article>
+      <article class="card"><h3>Abadá</h3><p>Salva e restaura sessões de abas</p><div class="rodape"><span class="versao">Versão <b>2026.12.2.2 (f35d32f)</b> · 02/12/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/sessoes-de-abas/Sessoes-de-abas.zip" download>Baixar ZIP</a></div></article>
+      <article class="card"><h3>CadaQual</h3><p>Empilha as abas sozinho conforme termos no título (pilhas no Vivaldi, grupos no Chrome)</p><div class="rodape"><span class="versao">Versão <b>2026.12.2.5 (ccb3282)</b> · 02/12/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/cadaqual/CadaQual.zip" download>Baixar ZIP</a></div></article>
+    </div>
+  </section>
+
+  <section id="scripts">
+    <h2>Scripts</h2>
+    <div class="grade">
+      <article class="card"><h3>DitoCujo</h3><p>Gera a referência ABNT e a citação da página aberta, completando pelo DOI</p><div class="rodape"><span class="versao">Versão <b>2026.11.12.1</b> · 13/11/2026</span><a class="baixar" href="https://eusouopeu.github.io/apex/scripts/ditocujo.user.js">Instalar script</a></div></article>
+      <article class="card"><h3>Crivo</h3><p>Filtros, bloqueio de domínios, ordenação e agrupamento nos resultados do Ecosia e do Startpage</p><div class="rodape"><span class="versao">Versão <b>2026.12.2.1</b> · 02/12/2026</span><a class="baixar" href="https://eusouopeu.github.io/apex/scripts/crivo.user.js">Instalar script</a></div></article>
+      <article class="card"><h3>CrivoTube</h3><p>Filtros, ordenação e agrupamento nas listagens do YouTube, mais controles extras no player</p><div class="rodape"><span class="versao">Versão <b>2026.12.2.2</b> · 02/12/2026</span><a class="baixar" href="https://eusouopeu.github.io/apex/scripts/crivotube.user.js">Instalar script</a></div></article>
     </div>
   </section>
 
@@ -103,6 +113,7 @@ footer{margin-top:48px;font-size:12px;color:var(--sub);border-top:1px solid var(
     <h2>Como instalar</h2>
     <div class="nota"><b>Apps:</b> baixe o APK no celular e, quando o Android pedir, permita a instalação de fontes desconhecidas. São builds de debug, assinadas sempre com a mesma chave, então uma versão nova instala por cima da antiga.</div>
     <div class="nota"><b>Extensões:</b> descompacte o ZIP, abra <code>chrome://extensions</code> (ou <code>vivaldi://extensions</code>), ative o modo de desenvolvedor e use “Carregar sem compactação” apontando para a pasta descompactada.</div>
+    <div class="nota"><b>Scripts:</b> instale o Tampermonkey (ou Violentmonkey) no navegador e clique em “Instalar script”; o gerenciador abre a tela de instalação e cuida das atualizações.</div>
   </section>
 
   <footer>Código desta página e da sincronização: <a href="https://github.com/eusouopeu/apex">github.com/eusouopeu/apex</a></footer>
