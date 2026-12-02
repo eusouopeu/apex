@@ -12,7 +12,7 @@ import { tmpdir } from 'node:os';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const CODIGOS = join(AQUI, '..', '..');
-const REPO = 'eusouopeu/apps-e-extensoes';
+const REPO = 'eusouopeu/apex';
 const ESTADO = join(AQUI, 'estado.json');
 const MIN_IDADE_MS = 2 * 60 * 1000; // ignora arquivo ainda sendo escrito pelo build
 
@@ -46,7 +46,7 @@ function localizar(item) {
     // Extensão sem build: zipa só os arquivos versionados no último commit.
     const commit = sh('git', ['-C', dir, 'rev-parse', '--short', 'HEAD']);
     const manifesto = JSON.parse(sh('git', ['-C', dir, 'show', 'HEAD:manifest.json']));
-    const tmp = join(tmpdir(), 'apps-e-extensoes');
+    const tmp = join(tmpdir(), 'apex');
     mkdirSync(tmp, { recursive: true });
     const arquivo = join(tmp, `${item.slug}.zip`);
     const exclusoes = (item.excluir ?? []).map((p) => `:(exclude)${p}`);
@@ -96,7 +96,7 @@ function gerarReadme(estado) {
     return `| ${item.nome} | ${item.descricao} | ${e.versao} | [${item.asset}](${urlDownload(item)}) |`;
   };
   const tabela = (tipo) => ITENS.filter((i) => i.tipo === tipo && !i.pausado).map(linha).join('\n');
-  return `# Apps e Extensões
+  return `# ApEx · Apps e Extensões
 
 Versões mais recentes dos meus apps Android e extensões de navegador. Os links
 abaixo são fixos: apontam sempre para a última versão publicada.
@@ -122,7 +122,7 @@ compactação" apontando para a pasta descompactada.
 
 ---
 
-Página: https://eusouopeu.github.io/apps-e-extensoes/
+Página: https://eusouopeu.github.io/apex/
 
 Atualizado automaticamente por \`sincronizar.mjs\`.
 `;
@@ -145,7 +145,7 @@ for (const item of ITENS) {
 
   if (simular) { console.log(`${item.slug}: publicaria ${atual.versao} de ${atual.arquivo}`); continue; }
   garantirRelease(item);
-  const tmp = join(tmpdir(), 'apps-e-extensoes', 'envio');
+  const tmp = join(tmpdir(), 'apex', 'envio');
   rmSync(tmp, { recursive: true, force: true });
   mkdirSync(tmp, { recursive: true });
   const envio = join(tmp, item.asset);

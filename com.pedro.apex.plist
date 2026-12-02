@@ -2,11 +2,11 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-  <key>Label</key><string>com.pedro.apps-e-extensoes</string>
+  <key>Label</key><string>com.pedro.apex</string>
   <key>ProgramArguments</key>
   <array>
     <string>/Users/pedro/.nvm/versions/node/v24.11.0/bin/node</string>
-    <string>/Users/pedro/Codigos/apps/_apps-e-extensoes/sincronizar.mjs</string>
+    <string>/Users/pedro/Codigos/apps/_apex/sincronizar.mjs</string>
   </array>
   <key>EnvironmentVariables</key>
   <dict>
@@ -14,7 +14,7 @@
   </dict>
   <key>StartInterval</key><integer>900</integer>
   <key>RunAtLoad</key><true/>
-  <key>StandardOutPath</key><string>/Users/pedro/Codigos/apps/_apps-e-extensoes/logs/sincronizar.log</string>
-  <key>StandardErrorPath</key><string>/Users/pedro/Codigos/apps/_apps-e-extensoes/logs/sincronizar.log</string>
+  <key>StandardOutPath</key><string>/Users/pedro/Codigos/apps/_apex/logs/sincronizar.log</string>
+  <key>StandardErrorPath</key><string>/Users/pedro/Codigos/apps/_apex/logs/sincronizar.log</string>
 </dict>
 </plist>
