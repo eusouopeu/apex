@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.pedro.apps-e-extensoes</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/pedro/.nvm/versions/node/v24.11.0/bin/node</string>
+    <string>/Users/pedro/Codigos/apps/_apps-e-extensoes/sincronizar.mjs</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key><string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+  </dict>
+  <key>StartInterval</key><integer>900</integer>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/Users/pedro/Codigos/apps/_apps-e-extensoes/logs/sincronizar.log</string>
+  <key>StandardErrorPath</key><string>/Users/pedro/Codigos/apps/_apps-e-extensoes/logs/sincronizar.log</string>
+</dict>
+</plist>

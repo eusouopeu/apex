@@ -1,0 +1,9 @@
+[
+  {"slug": "e-ditado", "nome": "e-ditado", "tipo": "apk", "descricao": "Converte PDF em texto legível e editável no celular", "pasta": "apps/e-ditado", "padrao": "^e-ditado-(.+)\\.apk$", "asset": "e-ditado.apk"},
+  {"slug": "linguado", "nome": "Linguado", "tipo": "apk", "descricao": "Estudo de idiomas com vocabulário e revisão espaçada", "pasta": "apps/linguado", "padrao": "^Linguado-(.+)\\.apk$", "asset": "Linguado.apk", "pausado": true},
+  {"slug": "pombo", "nome": "Pombo", "tipo": "apk", "descricao": "Mensageiro pessoal entre celular e Mac", "pasta": "apps/pombo", "padrao": "^Pombo-(\\d.+)\\.apk$", "asset": "Pombo.apk"},
+  {"slug": "todavia", "nome": "Todavia", "tipo": "apk", "descricao": "Radar de notícias de jornais brasileiros", "pasta": "apps/todavia", "arquivo": "apk/radar-noticias.apk", "asset": "Todavia.apk"},
+  {"slug": "zimu", "nome": "Zimu", "tipo": "zip", "descricao": "Legendas da Netflix, YouTube e Prime Video como estudo de mandarim", "pasta": "extensoes/navegador/zimu", "padrao": "^Zimu-(.+)\\.zip$", "asset": "Zimu.zip"},
+  {"slug": "leitor-mandarim", "nome": "Leitor de Mandarim", "tipo": "zip", "descricao": "Consulta de mandarim em páginas (aposentada, substituída pelo Zimu)", "pasta": "extensoes/navegador/leitor-mandarim", "gitZip": true, "excluir": [".gitignore", "*.md"], "asset": "Leitor-de-Mandarim.zip"},
+  {"slug": "sessoes-de-abas", "nome": "Sessões de abas", "tipo": "zip", "descricao": "Salva e restaura sessões de abas", "pasta": "extensoes/navegador/sessoes-de-abas", "gitZip": true, "excluir": [".gitignore", "*.md", "test", "package.json", "pnpm-lock.yaml", "jsconfig.json"], "asset": "Sessoes-de-abas.zip"}
+]
