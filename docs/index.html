@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Apps e Extensões</title>
+<title>ApEx · Apps e Extensões</title>
 <meta name="description" content="Versões mais recentes dos apps Android e das extensões de navegador do Pedro, com links fixos de download.">
 <meta name="theme-color" content="#f5f5f8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14181c" media="(prefers-color-scheme: dark)">
@@ -33,6 +33,9 @@ main{max-width:960px;margin:0 auto;padding:28px 20px 64px}
 .meta .rot{text-transform:uppercase;letter-spacing:.16em;font-weight:600;font-size:10px}
 .meta .pill{margin-left:6px;padding:2px 8px;border-radius:99px;background:var(--caneta-soft);color:var(--caneta);font-weight:700}
 h1{font-weight:900;font-size:clamp(32px,6vw,44px);margin:18px 0 8px}
+.apex .ap{color:#6b21a8}.apex .ex{color:#a855f7}
+@media (prefers-color-scheme:dark){:root:not([data-tema="claro"]) .apex .ap{color:#d8b4fe}}
+:root[data-tema="escuro"] .apex .ap{color:#d8b4fe}
 .sub{color:var(--ink-3);font-size:15px;max-width:60ch}
 .miudo{color:var(--sub);font-size:12px;margin-top:6px}
 .secoes{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 8px}
@@ -60,7 +63,7 @@ footer{margin-top:48px;font-size:12px;color:var(--sub);border-top:1px solid var(
 </head>
 <body>
 <header class="topo">
-  <span class="num">01</span><span class="tit">Apps e Extensões</span>
+  <span class="num">01</span><span class="tit">ApEx</span>
   <button id="tema" aria-label="Alternar tema claro e escuro" title="Alternar tema">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
   </button>
@@ -68,8 +71,8 @@ footer{margin-top:48px;font-size:12px;color:var(--sub);border-top:1px solid var(
 <div class="barra"><i></i></div>
 <main>
   <div class="meta"><span><b>01</b> / 01</span><span class="rot">Atualizado<span class="pill">02/12/2026</span></span></div>
-  <h1>Apps e Extensões</h1>
-  <p class="sub">Versões mais recentes dos meus apps Android e das minhas extensões de navegador. Os botões apontam sempre para a última versão publicada.</p>
+  <h1 class="apex" aria-label="ApEx, Apps e Extensões"><span class="ap">Ap</span><span class="ex">Ex</span></h1>
+  <p class="sub apex"><b class="ap">Ap</b>ps e <b class="ex">Ex</b>tensões: versões mais recentes dos meus apps Android e das minhas extensões de navegador. Os botões apontam sempre para a última versão publicada.</p>
   <p class="miudo">Sincronizado automaticamente a partir dos projetos</p>
   <nav class="secoes" aria-label="Seções">
     <span class="rot">Seções</span>
@@ -81,18 +84,18 @@ footer{margin-top:48px;font-size:12px;color:var(--sub);border-top:1px solid var(
   <section id="apps">
     <h2>Apps Android</h2>
     <div class="grade">
-      <article class="card"><h3>e-ditado</h3><p>Converte PDF em texto legível e editável no celular</p><div class="rodape"><span class="versao">Versão <b>2026.11.29-2</b> · 29/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/e-ditado/e-ditado.apk" download>Baixar APK</a></div></article>
-      <article class="card"><h3>Pombo</h3><p>Mensageiro pessoal entre celular e Mac</p><div class="rodape"><span class="versao">Versão <b>2026.12.02-2</b> · 02/12/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/pombo/Pombo.apk" download>Baixar APK</a></div></article>
-      <article class="card"><h3>Todavia</h3><p>Radar de notícias de jornais brasileiros</p><div class="rodape"><span class="versao">Versão <b>2026.11.21-1</b> · 22/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/todavia/Todavia.apk" download>Baixar APK</a></div></article>
+      <article class="card"><h3>e-ditado</h3><p>Converte PDF em texto legível e editável no celular</p><div class="rodape"><span class="versao">Versão <b>2026.11.29-2</b> · 29/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/e-ditado/e-ditado.apk" download>Baixar APK</a></div></article>
+      <article class="card"><h3>Pombo</h3><p>Mensageiro pessoal entre celular e Mac</p><div class="rodape"><span class="versao">Versão <b>2026.12.02-2</b> · 02/12/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/pombo/Pombo.apk" download>Baixar APK</a></div></article>
+      <article class="card"><h3>Todavia</h3><p>Radar de notícias de jornais brasileiros</p><div class="rodape"><span class="versao">Versão <b>2026.11.21-1</b> · 22/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/todavia/Todavia.apk" download>Baixar APK</a></div></article>
     </div>
   </section>
 
   <section id="extensoes">
     <h2>Extensões de navegador</h2>
     <div class="grade">
-      <article class="card"><h3>Zimu</h3><p>Legendas da Netflix, YouTube e Prime Video como estudo de mandarim</p><div class="rodape"><span class="versao">Versão <b>2026.11.15-1</b> · 16/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/zimu/Zimu.zip" download>Baixar ZIP</a></div></article>
-      <article class="card"><h3>Leitor de Mandarim</h3><p>Consulta de mandarim em páginas (aposentada, substituída pelo Zimu)</p><div class="rodape"><span class="versao">Versão <b>1.1.0 (3937cd1)</b> · 16/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/leitor-mandarim/Leitor-de-Mandarim.zip" download>Baixar ZIP</a></div></article>
-      <article class="card"><h3>Abadá</h3><p>Salva e restaura sessões de abas</p><div class="rodape"><span class="versao">Versão <b>2026.12.2.2 (a604bbf)</b> · 02/12/2026</span><a class="baixar" href="https://github.com/eusouopeu/apps-e-extensoes/releases/download/sessoes-de-abas/Sessoes-de-abas.zip" download>Baixar ZIP</a></div></article>
+      <article class="card"><h3>Gogó</h3><p>Legendas da Netflix, YouTube e Prime Video como estudo de mandarim</p><div class="rodape"><span class="versao">Versão <b>2026.11.15-1</b> · 16/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/zimu/Zimu.zip" download>Baixar ZIP</a></div></article>
+      <article class="card"><h3>Leitor de Mandarim</h3><p>Consulta de mandarim em páginas (aposentada, substituída pelo Gogó)</p><div class="rodape"><span class="versao">Versão <b>1.1.0 (3937cd1)</b> · 16/11/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/leitor-mandarim/Leitor-de-Mandarim.zip" download>Baixar ZIP</a></div></article>
+      <article class="card"><h3>Abadá</h3><p>Salva e restaura sessões de abas</p><div class="rodape"><span class="versao">Versão <b>2026.12.2.2 (a604bbf)</b> · 02/12/2026</span><a class="baixar" href="https://github.com/eusouopeu/apex/releases/download/sessoes-de-abas/Sessoes-de-abas.zip" download>Baixar ZIP</a></div></article>
     </div>
   </section>
 
@@ -102,7 +105,7 @@ footer{margin-top:48px;font-size:12px;color:var(--sub);border-top:1px solid var(
     <div class="nota"><b>Extensões:</b> descompacte o ZIP, abra <code>chrome://extensions</code> (ou <code>vivaldi://extensions</code>), ative o modo de desenvolvedor e use “Carregar sem compactação” apontando para a pasta descompactada.</div>
   </section>
 
-  <footer>Código desta página e da sincronização: <a href="https://github.com/eusouopeu/apps-e-extensoes">github.com/eusouopeu/apps-e-extensoes</a></footer>
+  <footer>Código desta página e da sincronização: <a href="https://github.com/eusouopeu/apex">github.com/eusouopeu/apex</a></footer>
 </main>
 <script>
 document.getElementById('tema').addEventListener('click',()=>{const r=document.documentElement;const escuro=r.dataset.tema?r.dataset.tema==='escuro':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.tema=escuro?'claro':'escuro';try{localStorage.setItem('tema',r.dataset.tema)}catch{}});
