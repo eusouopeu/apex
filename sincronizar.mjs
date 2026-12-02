@@ -69,6 +69,26 @@ function urlDownload(item) {
   return `https://github.com/${REPO}/releases/download/${item.slug}/${item.asset}`;
 }
 
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const dataBr = (iso) => iso ? iso.split('-').reverse().join('/') : '';
+
+function gerarPagina(estado) {
+  const card = (item) => {
+    const e = estado[item.slug];
+    const botao = e
+      ? `<a class="baixar" href="${urlDownload(item)}" download>Baixar ${item.tipo === 'apk' ? 'APK' : 'ZIP'}</a>`
+      : '<span class="baixar off">Em breve</span>';
+    const versao = e ? `<span class="versao">Versão <b>${esc(e.versao)}</b> · ${dataBr(e.data)}</span>` : '<span class="versao">Ainda não publicado</span>';
+    return `      <article class="card"><h3>${esc(item.nome)}</h3><p>${esc(item.descricao)}</p><div class="rodape">${versao}${botao}</div></article>`;
+  };
+  const lista = (tipo) => ITENS.filter((i) => i.tipo === tipo && !i.pausado).map(card).join('\n');
+  const datas = Object.values(estado).map((e) => e.data).filter(Boolean).sort();
+  return readFileSync(join(AQUI, 'pagina.html'), 'utf8')
+    .replace('{{APPS}}', lista('apk'))
+    .replace('{{EXTENSOES}}', lista('zip'))
+    .replace('{{ATUALIZADO}}', dataBr(datas.at(-1)));
+}
+
 function gerarReadme(estado) {
   const linha = (item) => {
     const e = estado[item.slug];
@@ -101,6 +121,8 @@ Para instalar no Chrome, Vivaldi ou Edge: descompacte o ZIP, abra
 compactação" apontando para a pasta descompactada.
 
 ---
+
+Página: https://eusouopeu.github.io/apps-e-extensoes/
 
 Atualizado automaticamente por \`sincronizar.mjs\`.
 `;
@@ -139,8 +161,12 @@ for (const item of ITENS) {
 
 if (simular) process.exit(0);
 const readme = gerarReadme(estado);
+const PAGINA = join(AQUI, 'docs', 'index.html');
+const pagina = gerarPagina(estado);
+const paginaAtual = existsSync(PAGINA) ? readFileSync(PAGINA, 'utf8') : '';
 const readmeAtual = existsSync(join(AQUI, 'README.md')) ? readFileSync(join(AQUI, 'README.md'), 'utf8') : '';
-if (mudou || readme !== readmeAtual) {
+if (mudou || readme !== readmeAtual || pagina !== paginaAtual) {
+  writeFileSync(PAGINA, pagina);
   writeFileSync(ESTADO, JSON.stringify(estado, null, 2) + '\n');
   writeFileSync(join(AQUI, 'README.md'), readme);
   sh('git', ['-C', AQUI, 'add', '-A']);
