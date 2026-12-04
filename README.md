@@ -8,6 +8,7 @@ abaixo são fixos: apontam sempre para a última versão publicada.
 | App | Descrição | Versão | Download |
 |---|---|---|---|
 | e-ditado | Converte PDF em texto legível e editável no celular | 2026.11.29-2 | [e-ditado.apk](https://github.com/eusouopeu/apex/releases/download/e-ditado/e-ditado.apk) |
+| Ensaio | Teleprompter para ensaiar apresentações com a voz do celular | 2026.12.04-1 | [Ensaio.apk](https://github.com/eusouopeu/apex/releases/download/ensaio/Ensaio.apk) |
 | Pombo | Mensageiro pessoal entre celular e Mac | 2026.12.02-3 | [Pombo.apk](https://github.com/eusouopeu/apex/releases/download/pombo/Pombo.apk) |
 | Todavia | Radar de notícias de jornais brasileiros | 2026.11.21-1 | [Todavia.apk](https://github.com/eusouopeu/apex/releases/download/todavia/Todavia.apk) |
 

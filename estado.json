@@ -43,5 +43,10 @@
     "versao": "2026.12.2.2",
     "hash": "d28e0ee7b7b1f1487c427710b78f7b039a5781d64f5e5edc68416649bab86e38",
     "data": "2026-12-02"
+  },
+  "ensaio": {
+    "versao": "2026.12.04-1",
+    "hash": "aab548debb2ae7d85adbfd3c73682955b111727d519834f6343bf73ba063ce8f",
+    "data": "2026-12-04"
   }
 }
