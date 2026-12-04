@@ -1,5 +1,6 @@
 [
   {"slug": "e-ditado", "nome": "e-ditado", "tipo": "apk", "descricao": "Converte PDF em texto legível e editável no celular", "pasta": "apps/e-ditado", "padrao": "^e-ditado-(.+)\\.apk$", "asset": "e-ditado.apk"},
+  {"slug": "ensaio", "nome": "Ensaio", "tipo": "apk", "descricao": "Teleprompter para ensaiar apresentações com a voz do celular", "pasta": "apps/ensaio", "padrao": "^Ensaio-(.+)\\.apk$", "asset": "Ensaio.apk"},
   {"slug": "linguado", "nome": "Linguado", "tipo": "apk", "descricao": "Estudo de idiomas com vocabulário e revisão espaçada", "pasta": "apps/linguado", "padrao": "^Linguado-(.+)\\.apk$", "asset": "Linguado.apk", "pausado": true},
   {"slug": "pombo", "nome": "Pombo", "tipo": "apk", "descricao": "Mensageiro pessoal entre celular e Mac", "pasta": "apps/pombo", "padrao": "^Pombo-(\\d.+)\\.apk$", "asset": "Pombo.apk"},
   {"slug": "todavia", "nome": "Todavia", "tipo": "apk", "descricao": "Radar de notícias de jornais brasileiros", "pasta": "apps/todavia", "arquivo": "apk/radar-noticias.apk", "asset": "Todavia.apk"},
